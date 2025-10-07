@@ -6,15 +6,59 @@ import { DashboardScreen } from "./DashboardScreen";
 import { ProgressBar } from "./ProgressBar";
 
 export interface FormData {
+  // legacy / simple fields
   numberOfFounders: string;
   teamSize: string;
   foundersRelationship: string;
   orgStructure: string;
+
+  // Goals
   threeMonthGoal: string;
   sixMonthGoal: string;
   confidence: number;
   blockingFactors: string[];
   needsGrowthPlan: boolean | null;
+
+  // Extended onboarding fields (matched with OnboardScreens)
+  industry: string;
+  foundingAge: string;
+  location: string;
+  foundersBackground: string;
+
+  productType: string;
+  aiUsage: string;
+  dataSources: string;
+  techStack: string;
+  productMaturity: string;
+
+  marketSize: string;
+  customerSegment: string;
+  revenueModel: string;
+  competitorsLandscape: string;
+  tractionLevel: string;
+
+  fundingRaised: string;
+  burnRunway: string;
+  revenueBand: string;
+
+  foundersSkills: string;
+  teamRoles: string;
+  advisoryBoard: string;
+
+  milestones: string;
+  patentsIP: string;
+  partnerships: string;
+
+  socialPress: string;
+  websiteQuality: string;
+  openSource: string;
+
+  pitchDeck: string;
+  testimonials: string;
+  founderInterviews: string;
+
+  industryTrend: string;
+  economicIndicator: string;
 }
 
 type Section = 'onboard' | 'goals' | 'challenges' | 'dashboard';
@@ -27,11 +71,52 @@ const OnboardingForm = () => {
     teamSize: '',
     foundersRelationship: '',
     orgStructure: '',
+
     threeMonthGoal: '',
     sixMonthGoal: '',
     confidence: 50,
     blockingFactors: [],
-    needsGrowthPlan: null
+    needsGrowthPlan: null,
+
+    industry: '',
+    foundingAge: '',
+    location: '',
+    foundersBackground: '',
+
+    productType: '',
+    aiUsage: '',
+    dataSources: '',
+    techStack: '',
+    productMaturity: '',
+
+    marketSize: '',
+    customerSegment: '',
+    revenueModel: '',
+    competitorsLandscape: '',
+    tractionLevel: '',
+
+    fundingRaised: '',
+    burnRunway: '',
+    revenueBand: '',
+
+    foundersSkills: '',
+    teamRoles: '',
+    advisoryBoard: '',
+
+    milestones: '',
+    patentsIP: '',
+    partnerships: '',
+
+    socialPress: '',
+    websiteQuality: '',
+    openSource: '',
+
+    pitchDeck: '',
+    testimonials: '',
+    founderInterviews: '',
+
+    industryTrend: '',
+    economicIndicator: '',
   });
 
   const sections = ['Onboarding', 'Goals', 'Challenges', 'Dashboard'];
